@@ -4,16 +4,22 @@ const comparisons = [
     label: 'Location',
     old: 'Sits on the floor or wall. Visible in the room.',
     dba: 'Above your false ceiling. Nothing visible from inside.',
+    img: '/images/difference/location.jpg',
+    alt: 'Ceiling dehumidifier unit hidden above the false ceiling',
   },
   {
     label: 'Coverage',
     old: 'One unit treats one room. Two rooms means two units.',
     dba: 'Ducted airflow reaches every room from a single install.',
+    img: '/images/difference/coverage.jpg',
+    alt: 'Ducting branching from one unit to every room in the home',
   },
   {
     label: 'Upkeep',
     old: 'Fill the bucket. Empty it daily through humid season.',
     dba: 'Built-in pump drains to any point. No bucket, no schedule.',
+    img: '/images/difference/upkeep.jpg',
+    alt: 'Dry air delivered into a room from the ducted ceiling unit',
   },
 ];
 ---
@@ -64,13 +70,12 @@ const comparisons = [
         </div>
         <div class="relative flex-1">
           {comparisons.map((c) => (
-            <div class="px-6 sm:px-7 py-6 border-t border-cyan-500/15 flex flex-col justify-center" style="min-height:118px;">
-              <span class="text-[10px] font-mono tracking-[0.18em] uppercase text-cyan-500/50 mb-2.5">{c.label}</span>
-              <div class="flex items-start gap-3">
-                <svg class="w-4 h-4 mt-0.5 shrink-0 text-cyan-400" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                  <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.4"/>
-                  <path d="M6 10.5l2.5 2.5L14 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
+            <div class="px-6 sm:px-7 py-6 border-t border-cyan-500/15 flex items-center gap-4 sm:gap-5" style="min-height:118px;">
+              <div class="shrink-0 w-16 h-16 sm:w-[76px] sm:h-[76px] rounded-xl overflow-hidden ring-1 ring-cyan-500/25 bg-dt-900">
+                <img src={c.img} alt={c.alt} loading="lazy" decoding="async" width="480" height="360" class="w-full h-full object-cover" />
+              </div>
+              <div class="min-w-0">
+                <span class="block text-[10px] font-mono tracking-[0.18em] uppercase text-cyan-500/60 mb-2">{c.label}</span>
                 <p class="text-white text-[15px] leading-relaxed">{c.dba}</p>
               </div>
             </div>
