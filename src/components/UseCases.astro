@@ -1,0 +1,62 @@
+---
+const cases = [
+  {
+    title: 'Homes & apartments',
+    body: 'Bedrooms, wardrobes and storerooms stay dry through the wet season — no boxes on the floor, no daily emptying.',
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5M9.5 21v-6h5v6"/>`,
+  },
+  {
+    title: 'Offices',
+    body: 'One ceiling unit holds a comfortable, stable humidity across an open floor without cluttering the workspace.',
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 21V4h11v17M15 9h5v12M8 8h3M8 12h3M8 16h3"/>`,
+  },
+  {
+    title: 'Retail & F&B',
+    body: 'Keeps shopfronts, kitchens and back-of-house free of the sticky air and condensation that put customers off.',
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 8h16l-1 12H5L4 8zM8 8V6a4 4 0 018 0v2"/>`,
+  },
+  {
+    title: 'Warehouses & factories',
+    body: 'Protects stock, packaging and machinery from rust, warping and mould across large spans from a single install.',
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 21V8l9-4 9 4v13M3 21h18M8 21v-6h8v6M8 12h8"/>`,
+  },
+  {
+    title: 'Wine & storage rooms',
+    body: 'Holds a steady target humidity around the clock, so labels, corks and stored goods keep their condition.',
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 3h4v6a3 3 0 01-3 3 3 3 0 01-3-3V3h2zM11 12v7M9 21h6"/>`,
+  },
+  {
+    title: 'Gyms & studios',
+    body: 'Clears the heavy, damp air that builds up in busy rooms, keeping floors and mirrors clear between sessions.',
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6.5 6.5l11 11M4 9l2-2M20 15l-2 2M8 5L5 8M19 16l-3 3M2 12l3 3M22 12l-3-3"/>`,
+  },
+];
+---
+
+<section id="applications" class="py-24 bg-dt-950 text-white overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="mb-14 max-w-2xl">
+      <p class="text-[10px] font-mono tracking-[0.22em] uppercase text-cyan-400/80 mb-4">03 — Where it works</p>
+      <h2 class="font-display font-bold text-white leading-[1.05]" style="font-size:clamp(28px,4.5vw,52px);">
+        One approach, every kind of space.
+      </h2>
+      <p class="text-white/70 text-base leading-relaxed mt-6">
+        The same hidden ceiling unit suits a small flat or a full warehouse — you just size the capacity to the room. Here's where people put ours to work.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      {cases.map((c) => (
+        <div class="group rounded-3xl border border-white/10 bg-white/[0.02] p-7 hover:bg-white/[0.04] hover:border-cyan-400/25 transition-colors">
+          <div class="w-12 h-12 rounded-2xl bg-cyan-400/12 border border-cyan-400/20 flex items-center justify-center text-cyan-300 mb-5">
+            <svg width="22" height="22" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" set:html={c.icon} />
+          </div>
+          <h3 class="font-display font-semibold text-white text-lg mb-2">{c.title}</h3>
+          <p class="text-white/65 text-[15px] leading-relaxed">{c.body}</p>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>

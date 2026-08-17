@@ -4,22 +4,16 @@ const comparisons = [
     label: 'Location',
     old: 'Sits on the floor or wall. Visible in the room.',
     dba: 'Above your false ceiling. Nothing visible from inside.',
-    img: '/images/difference/location.jpg',
-    alt: 'Ceiling dehumidifier unit hidden above the false ceiling',
   },
   {
     label: 'Coverage',
     old: 'One unit treats one room. Two rooms means two units.',
     dba: 'Ducted airflow reaches every room from a single install.',
-    img: '/images/difference/coverage.jpg',
-    alt: 'Ducting branching from one unit to every room in the home',
   },
   {
     label: 'Upkeep',
     old: 'Fill the bucket. Empty it daily through humid season.',
     dba: 'Built-in pump drains to any point. No bucket, no schedule.',
-    img: '/images/difference/upkeep.jpg',
-    alt: 'Dry air delivered into a room from the ducted ceiling unit',
   },
 ];
 ---
@@ -28,33 +22,34 @@ const comparisons = [
   <div class="max-w-7xl mx-auto px-6 py-24">
 
     <div class="mb-14 max-w-2xl">
-      <p class="text-[10px] font-mono tracking-[0.22em] uppercase text-cyan-500/70 mb-4">01 — The difference</p>
+      <p class="text-[10px] font-mono tracking-[0.22em] uppercase text-cyan-400/80 mb-4">01 — The difference</p>
       <h2 class="font-display font-bold text-white leading-[1.05]" style="font-size:clamp(28px,4.5vw,52px);">
         Above the ceiling.<br/>Not on the floor.
       </h2>
-      <p class="text-white/45 text-base leading-relaxed mt-6">
+      <p class="text-white/70 text-base leading-relaxed mt-6">
         Same job, opposite approach. Here's how a ceiling unit compares to the portable box most homes still put up with.
       </p>
     </div>
 
-    <div class="grid sm:grid-cols-2 gap-4 lg:gap-6 items-stretch">
+    <div class="grid sm:grid-cols-2 gap-5 lg:gap-6 items-stretch">
 
       <!-- Standard portable — de-emphasised -->
-      <div class="rounded-2xl border border-white/8 bg-white/[0.015] overflow-hidden flex flex-col">
-        <div class="flex items-center justify-between px-6 sm:px-7 pt-6 pb-5">
-          <span class="text-[11px] font-mono tracking-[0.18em] uppercase text-white/30">Standard portable</span>
-          <span class="text-[10px] font-mono tracking-[0.14em] uppercase text-white/20 border border-white/10 rounded-full px-2.5 py-1">The old way</span>
+      <div class="rounded-[28px] border border-white/10 bg-white/[0.02] p-3 sm:p-4 flex flex-col">
+        <div class="flex items-center justify-between px-4 sm:px-5 pt-4 pb-5">
+          <span class="text-[11px] font-mono tracking-[0.16em] uppercase text-white/45">Standard portable</span>
+          <span class="text-[10px] font-mono tracking-[0.12em] uppercase text-white/40 border border-white/15 rounded-full px-3 py-1.5">The old way</span>
         </div>
-        <div class="flex-1">
+        <div class="flex-1 flex flex-col gap-3">
           {comparisons.map((c) => (
-            <div class="px-6 sm:px-7 py-6 border-t border-white/8 flex flex-col justify-center" style="min-height:118px;">
-              <span class="text-[10px] font-mono tracking-[0.18em] uppercase text-white/25 mb-2.5">{c.label}</span>
-              <div class="flex items-start gap-3">
-                <svg class="w-4 h-4 mt-0.5 shrink-0 text-white/25" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                  <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.4"/>
-                  <path d="M7 7l6 6M13 7l-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                </svg>
-                <p class="text-white/45 text-[15px] leading-relaxed">{c.old}</p>
+            <div class="rounded-2xl bg-white/[0.02] px-5 py-5 flex flex-col justify-center" style="min-height:112px;">
+              <span class="text-[10px] font-mono tracking-[0.16em] uppercase text-white/40 mb-3">{c.label}</span>
+              <div class="flex items-start gap-3.5">
+                <span class="shrink-0 w-6 h-6 rounded-full bg-white/[0.06] flex items-center justify-center mt-0.5">
+                  <svg class="w-3.5 h-3.5 text-white/40" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M6 6l8 8M14 6l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <p class="text-white/65 text-[15px] leading-relaxed">{c.old}</p>
               </div>
             </div>
           ))}
@@ -62,20 +57,22 @@ const comparisons = [
       </div>
 
       <!-- DBA ceiling unit — highlighted winner -->
-      <div class="relative rounded-2xl border border-cyan-500/30 bg-cyan-500/[0.04] overflow-hidden flex flex-col">
-        <div class="absolute inset-x-0 -top-24 h-40 bg-cyan-500/10 blur-3xl pointer-events-none" aria-hidden="true"></div>
-        <div class="relative flex items-center justify-between px-6 sm:px-7 pt-6 pb-5">
-          <span class="text-[11px] font-mono tracking-[0.18em] uppercase text-cyan-400">DBA ceiling unit</span>
-          <span class="text-[10px] font-mono tracking-[0.14em] uppercase text-cyan-300 bg-cyan-500/15 border border-cyan-500/30 rounded-full px-2.5 py-1">The DBA way</span>
+      <div class="relative rounded-[28px] border border-cyan-400/30 bg-cyan-500/[0.05] p-3 sm:p-4 flex flex-col overflow-hidden">
+        <div class="absolute inset-x-0 -top-24 h-40 bg-cyan-500/15 blur-3xl pointer-events-none" aria-hidden="true"></div>
+        <div class="relative flex items-center justify-between px-4 sm:px-5 pt-4 pb-5">
+          <span class="text-[11px] font-mono tracking-[0.16em] uppercase text-cyan-300">DBA ceiling unit</span>
+          <span class="text-[10px] font-mono tracking-[0.12em] uppercase text-cyan-200 bg-cyan-400/20 border border-cyan-400/40 rounded-full px-3 py-1.5">The DBA way</span>
         </div>
-        <div class="relative flex-1">
+        <div class="relative flex-1 flex flex-col gap-3">
           {comparisons.map((c) => (
-            <div class="px-6 sm:px-7 py-6 border-t border-cyan-500/15 flex items-center gap-4 sm:gap-5" style="min-height:118px;">
-              <div class="shrink-0 w-16 h-16 sm:w-[76px] sm:h-[76px] rounded-xl overflow-hidden ring-1 ring-cyan-500/25 bg-dt-900">
-                <img src={c.img} alt={c.alt} loading="lazy" decoding="async" width="480" height="360" class="w-full h-full object-cover" />
-              </div>
-              <div class="min-w-0">
-                <span class="block text-[10px] font-mono tracking-[0.18em] uppercase text-cyan-500/60 mb-2">{c.label}</span>
+            <div class="rounded-2xl bg-cyan-400/[0.06] ring-1 ring-inset ring-cyan-400/10 px-5 py-5 flex flex-col justify-center" style="min-height:112px;">
+              <span class="text-[10px] font-mono tracking-[0.16em] uppercase text-cyan-300/80 mb-3">{c.label}</span>
+              <div class="flex items-start gap-3.5">
+                <span class="shrink-0 w-6 h-6 rounded-full bg-cyan-400/20 flex items-center justify-center mt-0.5">
+                  <svg class="w-3.5 h-3.5 text-cyan-200" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M5 10.5l3.5 3.5L15 6.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
                 <p class="text-white text-[15px] leading-relaxed">{c.dba}</p>
               </div>
             </div>

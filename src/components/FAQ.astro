@@ -1,0 +1,68 @@
+---
+const faqs = [
+  {
+    q: 'Will I see or hear the unit once it\'s installed?',
+    a: 'No. It sits above your false ceiling, out of sight, and runs at around 39–50 dB depending on the model — quieter than a split aircon. Most people forget it\'s there.',
+  },
+  {
+    q: 'Do I still need to empty a water tank?',
+    a: 'Never. A built-in pump lifts the condensate and drains it to a floor trap, sink or drainpipe. There\'s no bucket to check and no daily routine through the humid season.',
+  },
+  {
+    q: 'Can one unit cover my whole home?',
+    a: 'Usually, yes. Ducting carries dry air from a single unit to every room, so you don\'t need one machine per space. For larger or split layouts we\'ll size it — or plan two zones — during the site check.',
+  },
+  {
+    q: 'Does it need a false ceiling already?',
+    a: 'A false ceiling is the tidiest option since it hides the unit completely, but it isn\'t the only one. If you don\'t have one, we\'ll talk through the alternatives when we look at your space.',
+  },
+  {
+    q: 'How much does it cost to run?',
+    a: 'Far less than most people expect. The units are tuned for Hong Kong\'s climate and only work as hard as the air needs, holding your target humidity instead of running flat out.',
+  },
+  {
+    q: 'How does installation work?',
+    a: 'We start with a quick check of your space and layout, agree on the unit and drain route, then our team handles the install and ducting. Most homes are done in a day.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<section id="faq" class="py-24 bg-slate-50">
+  <div class="max-w-3xl mx-auto px-6">
+
+    <div class="mb-12">
+      <p class="text-xs font-semibold tracking-[0.16em] uppercase text-cyan-600 mb-3">04 — Common questions</p>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl text-slate-900 leading-tight">
+        The things people ask us first.
+      </h2>
+    </div>
+
+    <div class="flex flex-col gap-3">
+      {faqs.map((f) => (
+        <details class="group rounded-2xl border border-slate-200 bg-white px-6 py-1 open:shadow-sm transition-shadow">
+          <summary class="flex items-center justify-between gap-4 py-5 cursor-pointer list-none">
+            <span class="font-display font-semibold text-slate-900 text-[15px] sm:text-base">{f.q}</span>
+            <span class="shrink-0 w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-400 group-open:bg-cyan-600 group-open:border-cyan-600 group-open:text-white transition-colors">
+              <svg class="w-3.5 h-3.5 transition-transform group-open:rotate-45" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </summary>
+          <p class="text-slate-600 text-[15px] leading-relaxed pb-6 pr-10">{f.a}</p>
+        </details>
+      ))}
+    </div>
+
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+</section>
