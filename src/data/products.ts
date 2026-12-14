@@ -388,7 +388,7 @@ export const productLines: ProductLine[] = [
           "RS485 Modbus and BMS integration",
         ],
         image: "/images/products/industrial.jpg?v=2",
-        sourceUrl: "https://www.dba.hk/collections/industrial-dehumidifier",
+        sourceUrl: "https://www.dba.hk/collections/commercial-industrial-dehumidifier",
         enquiryText: "Hi DBA, I'm looking for an industrial dehumidifier for a large space. Could you advise and share a quote?",
       },
       {
